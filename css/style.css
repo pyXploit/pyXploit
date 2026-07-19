@@ -205,7 +205,7 @@ h2 {
   color: var(--text-secondary);
   margin-bottom: 16px;
 }
-
+ 
 .tags {
   display: flex;
   flex-wrap: wrap;
